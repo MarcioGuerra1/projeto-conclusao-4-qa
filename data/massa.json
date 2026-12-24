@@ -1,0 +1,28 @@
+{
+  "animal": {
+    "id": 23122026,
+    "category": { "id": 1, "name": "gato" },
+    "name": "Bichento",
+    "photoUrls": [],
+    "tags": [],
+    "status": "available"
+  },
+  "usuaria": {
+    "id": 23122027,
+    "username": "hermione.granger",
+    "firstName": "Hermione",
+    "lastName": "Granger",
+    "email": "hermione.granger@example.com",
+    "password": "senha-ficticia",
+    "phone": "11900000000",
+    "userStatus": 1
+  },
+  "pedido": {
+    "id": 4,
+    "petId": 23122026,
+    "quantity": 1,
+    "shipDate": "2026-12-23T12:00:00.000Z",
+    "status": "placed",
+    "complete": true
+  }
+}

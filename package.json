@@ -1,0 +1,14 @@
+{
+  "name": "projeto-conclusao-4-qa",
+  "version": "1.0.0",
+  "description": "Testes de API da PetStore com Playwright e JavaScript",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "author": "Marcio Guerra",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
